@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Filipe 👋
 
-<!--
-**filipebpitombeira/filipebpitombeira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT technician from Brazil, transitioning into software development.
+I run my own business as a self-employed technician, fixing and maintaining computers for my clients. Now I'm learning to build the software side.
 
-Here are some ideas to get you started:
+### 🔨 What I'm working on
+- **Sem Aperreio** _(repository coming soon)_: a web app to manage the finances of a Brazilian micro-entrepreneur (MEI), with a Northeast Brazilian (Ceará) visual identity
+- **[ProgramacaoC](https://github.com/filipebpitombeira/ProgramacaoC)**: C exercises and challenges, from "Hello, world" to a Super Trunfo card registration game
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧰 Tools I use
+`C` · `HTML` · `Git` · `VS Code` · AI-assisted development
+Background in hardware, maintenance and technical support
+
+### 🌱 Currently learning
+Programming fundamentals, web development and English for tech
+
+---
+
+🇧🇷 **Em português:** sou técnico de informática autônomo e estou migrando para desenvolvimento de software. Aqui ficam meus estudos e projetos, como o Sem Aperreio, um sistema para organizar as finanças do MEI.
