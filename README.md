@@ -20,6 +20,7 @@ I have 15+ years in IT support, hardware and infrastructure. Now I build softwar
 | Project | What it is | Stack |
 |---|---|---|
 | **[Sem Aperreio](https://github.com/filipebpitombeira/sem-aperreio)** · [▶ live demo](https://filipebpitombeira.github.io/sem-aperreio/) | Finance manager for Brazilian micro-entrepreneurs (MEI): transactions, revenue-cap tracker, tax checklist, charts. I use it for my own business. | HTML · CSS · JavaScript |
+| **[FLTEC website](https://github.com/filipebpitombeira/fltec-site)** · [▶ live](https://fltec.com.br) | Website for my IT business: animated logo that travels with the scroll, 3D tilt, smooth scrolling, accessible and responsive. | HTML · CSS · JavaScript · GSAP |
 | **[ProgramacaoC](https://github.com/filipebpitombeira/ProgramacaoC)** | C exercises and challenges, from "Hello, world" to a card game with comparison logic. | C |
 | **WhatsApp support bot** *(coming soon)* | Customer-support chatbot for WhatsApp, powered by a local LLM. | Node.js · whatsapp-web.js · Ollama |
 
