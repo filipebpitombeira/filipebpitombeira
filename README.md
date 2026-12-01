@@ -1,19 +1,39 @@
-# Hi, I'm Filipe 👋
+# Hi, I'm Filipe Pitombeira 👋
 
-IT technician from Brazil, transitioning into software development.
-I run my own business as a self-employed technician, fixing and maintaining computers for my clients. Now I'm learning to build the software side.
+**IT professional from Brazil, moving into software development.**
+My background is in hardware, infrastructure and support. Now I build software that solves the problems I see every day: in small businesses, in healthcare and in my own company.
 
-### 🔨 What I'm working on
-- **[Sem Aperreio](https://github.com/filipebpitombeira/sem-aperreio)**: a web app to manage the finances of a Brazilian micro-entrepreneur (MEI), with a Northeast Brazilian (Ceará) visual identity
-- **[ProgramacaoC](https://github.com/filipebpitombeira/ProgramacaoC)**: C exercises and challenges, from "Hello, world" to a Super Trunfo card registration game
-
-### 🧰 Tools I use
-`C` · `HTML` · `Git` · `VS Code` · AI-assisted development
-Background in hardware, maintenance and technical support
-
-### 🌱 Currently learning
-Programming fundamentals, web development and English for tech
+🌐 [fltec.com.br](https://fltec.com.br) · 🇧🇷 Brazil (UTC−3) · 💬 Portuguese (native), English (learning)
 
 ---
 
-🇧🇷 **Em português:** sou técnico de informática autônomo e estou migrando para desenvolvimento de software. Aqui ficam meus estudos e projetos, como o Sem Aperreio, um sistema para organizar as finanças do MEI.
+### 💼 What I do
+
+- **IT Manager** (contract) · *Laboratório de Análises Clínicas São Lucas*: I run the IT of a clinical analysis lab: infrastructure, systems, support and vendors.
+- **Business Analyst** (remote, contract) · *HealthDev*: I turn business needs into requirements for healthcare software.
+- **Founder** · *[FLTEC](https://fltec.com.br)*: my own IT business: technical support, maintenance, and simple websites and systems for clients.
+
+### 🔨 Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| **[Sem Aperreio](https://github.com/filipebpitombeira/sem-aperreio)** · [▶ live demo](https://filipebpitombeira.github.io/sem-aperreio/) | Finance manager for Brazilian micro-entrepreneurs (MEI): transactions, revenue-cap tracker, tax checklist, charts. I use it for my own business. | HTML · CSS · JavaScript |
+| **[ProgramacaoC](https://github.com/filipebpitombeira/ProgramacaoC)** | C exercises and challenges, from "Hello, world" to a card game with comparison logic. | C |
+| **WhatsApp support bot** *(coming soon)* | Customer-support chatbot for WhatsApp, powered by a local LLM. | Node.js · whatsapp-web.js · Ollama |
+
+### 🧰 Tech
+
+**Languages & web:** `C` · `JavaScript` · `HTML` · `CSS` · `Node.js` *(learning)*
+**AI:** local LLMs with `Ollama` and `Open WebUI` on my own home server · AI-assisted development
+**Tools:** `Git` · `GitHub` · `VS Code`
+**Infrastructure:** hardware, networks, maintenance and support · self-hosted home server (ZimaOS)
+
+### 🌱 Currently learning
+
+- AI engineering (*Formação Expert em IA*, Daxus)
+- Back-end with Node.js
+- English for tech
+
+---
+
+🇧🇷 **Em português:** sou profissional de TI, migrando para desenvolvimento de software. Sou Gerente de TI em um laboratório de análises clínicas, Analista de Negócios na HealthDev e tenho minha própria empresa, a [FLTEC](https://fltec.com.br). Aqui ficam meus projetos, como o **Sem Aperreio**, um sistema para organizar as finanças do MEI.
