@@ -1,9 +1,11 @@
 # Hi, I'm Filipe Pitombeira 👋
 
 **IT professional from Brazil, moving into software development.**
-My background is in hardware, infrastructure and support. Now I build software that solves the problems I see every day: in small businesses, in healthcare and in my own company.
+I have 15+ years in IT support, hardware and infrastructure. Now I build software that solves the problems I see every day: in small businesses, in healthcare and in my own company.
 
-🌐 [fltec.com.br](https://fltec.com.br) · 🇧🇷 Brazil (UTC−3) · 💬 Portuguese (native), English (learning)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-filipepitombeira-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/filipepitombeira/) [![Website](https://img.shields.io/badge/Website-fltec.com.br-222?logo=googlechrome&logoColor=white)](https://fltec.com.br)
+
+🇧🇷 Ceará, Brazil (UTC−3) · 💬 Portuguese (native), English (learning)
 
 ---
 
@@ -36,4 +38,4 @@ My background is in hardware, infrastructure and support. Now I build software t
 
 ---
 
-🇧🇷 **Em português:** sou profissional de TI, migrando para desenvolvimento de software. Sou Gerente de TI em um laboratório de análises clínicas, Analista de Negócios na HealthDev e tenho minha própria empresa, a [FLTEC](https://fltec.com.br). Aqui ficam meus projetos, como o **Sem Aperreio**, um sistema para organizar as finanças do MEI.
+🇧🇷 **Em português:** sou profissional de TI com mais de 15 anos em suporte, migrando para desenvolvimento de software. Sou Gerente de TI em um laboratório de análises clínicas, Analista de Negócios na HealthDev e tenho minha própria empresa, a [FLTEC](https://fltec.com.br). Aqui ficam meus projetos, como o **Sem Aperreio**, um sistema para organizar as finanças do MEI.
