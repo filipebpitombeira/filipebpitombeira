@@ -21,7 +21,6 @@ I have 15+ years in IT support, hardware and infrastructure. Now I build softwar
 |---|---|---|
 | **Sem Aperreio** | Finance manager for Brazilian micro-entrepreneurs (MEI): transactions, revenue-cap tracker, tax checklist, charts. I use it for my own business. | HTML · CSS · JavaScript |
 | **FLTEC website** · [▶ live](https://fltec.com.br) | Website for my IT business: animated logo that travels with the scroll, 3D tilt, smooth scrolling, accessible and responsive. | HTML · CSS · JavaScript · GSAP |
-| **FinanceHub** | Personal and business finance system, self-hosted on my home server. | Node.js · PostgreSQL · ZimaOS |
 | **WhatsApp support bot** | Customer-support chatbot for WhatsApp, powered by a local LLM running on my own server. | Node.js · whatsapp-web.js · Ollama |
 | **C exercises** | Exercises and challenges from my Computer Science studies, from "Hello, world" to a card game with comparison logic. | C |
 
